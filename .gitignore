@@ -1,3 +1,18 @@
+# Ghostwrite
+*.backup
+
+# Drawio
+*.bkp
+
+# Kate
+*.kate-swp
+
+# vi
+*.swp
+
+# Python
+*__
+
 # Prerequisites
 *.d
 
